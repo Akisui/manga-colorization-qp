@@ -1,0 +1,116 @@
+{
+  "paper": "Sato et al. 2014, Reference-based manga colorization by graph correspondence using quadratic programming",
+  "reference": "examples/demo/demo_reference.png",
+  "target": "examples/demo/demo_target.png",
+  "output": "examples/demo/demo_output.png",
+  "reference_region_count": 5,
+  "target_region_count": 5,
+  "padded_node_count": 5,
+  "lambda_min": -1.1063580180795811,
+  "objective": -3.3145527498751846,
+  "solver_success": true,
+  "solver_message": "Optimization terminated successfully",
+  "solver_iterations": 12,
+  "matches": [
+    {
+      "target_region": 0,
+      "target_area": 982.0,
+      "target_centroid": [
+        100.0,
+        38.63543788187373
+      ],
+      "reference_region": 0,
+      "reference_area": 982.0,
+      "reference_centroid": [
+        90.0,
+        42.63543788187373
+      ],
+      "color": [
+        102.0,
+        63.0,
+        40.0
+      ],
+      "colored": true
+    },
+    {
+      "target_region": 1,
+      "target_area": 1085.0,
+      "target_centroid": [
+        100.0,
+        66.0
+      ],
+      "reference_region": 1,
+      "reference_area": 1085.0,
+      "reference_centroid": [
+        90.0,
+        70.0
+      ],
+      "color": [
+        242.0,
+        196.0,
+        158.0
+      ],
+      "colored": true
+    },
+    {
+      "target_region": 2,
+      "target_area": 507.0,
+      "target_centroid": [
+        146.0,
+        113.0
+      ],
+      "reference_region": 4,
+      "reference_area": 507.0,
+      "reference_centroid": [
+        136.0,
+        119.0
+      ],
+      "color": [
+        242.0,
+        196.0,
+        158.0
+      ],
+      "colored": true
+    },
+    {
+      "target_region": 3,
+      "target_area": 2989.0,
+      "target_centroid": [
+        100.0,
+        122.0
+      ],
+      "reference_region": 2,
+      "reference_area": 2989.0,
+      "reference_centroid": [
+        90.0,
+        122.0
+      ],
+      "color": [
+        63.0,
+        120.0,
+        203.0
+      ],
+      "colored": true
+    },
+    {
+      "target_region": 4,
+      "target_area": 507.0,
+      "target_centroid": [
+        52.0,
+        123.0
+      ],
+      "reference_region": 3,
+      "reference_area": 507.0,
+      "reference_centroid": [
+        44.0,
+        119.0
+      ],
+      "color": [
+        242.0,
+        196.0,
+        158.0
+      ],
+      "colored": true
+    }
+  ]
+}
